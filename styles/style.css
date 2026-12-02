@@ -1,0 +1,87 @@
+/* REGLA 1 */
+
+* {
+    font-family: "Google Sans", sans-serif;
+
+}
+
+/* REGLA 2 */
+
+body {
+    margin: 0px;
+    padding-left: 20%;
+    padding-right: 20%;
+
+}
+
+
+/* REGLA 3 */
+h1 {
+    text-decoration: underline;
+    color: darkcyan;
+    text-align: center;
+}
+
+/* REGLA 4 */
+.selector {
+    color: lightcyan;
+
+}
+
+
+/* REGLA 5 */
+.selectors {
+    border: solid darkcyan 1px;
+    border-radius: 5px;
+    padding: 5%;
+
+}
+
+/* REGLA 6 */
+#universal {
+    color: lightgoldenrodyellow;
+}
+
+/* REGLA 7 */
+h2.selector {
+    background-color: darkcyan;
+    padding: 1%;
+    border-radius: 5px;
+}
+
+
+h2#universal {
+    background-color: darkcyan;
+    padding: 1%;
+    border-radius: 5px;
+}
+/* REGLA 8  */
+span {
+    font-weight: 900;
+    background-color: black;
+    color: white;
+}
+
+/* REGLA 9 */
+li a {
+    text-decoration: none;
+}
+
+/* REGLA 10 */
+h3 {
+    background-color: rgba(0, 139, 139, 0.529);
+    padding: 0.5px;
+    border-radius: 5px;
+}
+
+/* REGLA  */
+#gallery div {
+    width: 100%;
+}
+
+/* REGLA 12 */
+img {
+    width: 100%;
+    border: solid darkcyan 1px;
+    border-radius: 5px;
+}
